@@ -1,0 +1,21 @@
+# build output
+out/
+bin/
+build/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# submission zip (build it locally, don't commit it)
+*.zip
