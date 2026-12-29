@@ -7,9 +7,11 @@ The brief splits the work into these four areas, and each member also presents t
 | Member | Module | Controller | Screen | Tests | UML they draw |
 |---|---|---|---|---|---|
 | A | Student / application | `ApplicationController` | `StudentDashboard` (browse, apply, status, submit report form) | – | Use case diagram |
-| B | Coordinator / placement | `PlacementController`, `SummaryController` | `CoordinatorDashboard` | 1, 2 | Sequence diagram (a): apply + approve/reject + full capacity |
+| B | Coordinator / placement | `PlacementController` | `CoordinatorDashboard` (except the Summary tab) | 1, 2 | Sequence diagram (a): apply + approve/reject + full capacity |
 | C | Academic supervisor / report | `ReportController` | `AcademicSupervisorDashboard` | 3 | Optional sequence diagram (c): report review |
-| D | Company supervisor / evaluation | `EvaluationController` | `CompanySupervisorDashboard` | 4, 5 | Sequence diagram (b): final evaluation + duplicate prevention |
+| D | Company supervisor / evaluation | `EvaluationController`, `SummaryController` | `CompanySupervisorDashboard`, Summary tab in `CoordinatorDashboard` | 4, 5 | Sequence diagram (b): final evaluation + duplicate prevention |
+
+See [TASKS.md](TASKS.md) for the dated checklist per member.
 
 The class diagram and the design pattern write-up are shared. One person keeps the master copy and everyone else adds their own classes to it.
 

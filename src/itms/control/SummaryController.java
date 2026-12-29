@@ -4,7 +4,7 @@ import itms.data.DataStore;
 
 /**
  * Control. Coordinator's "View Summary" screen.
- * Owner: Member B (coordinator / placement module).
+ * Owner: Member D (shown in a tab on the coordinator dashboard).
  */
 public class SummaryController {
     private final DataStore store;
